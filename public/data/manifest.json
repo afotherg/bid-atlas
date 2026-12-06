@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:18:15.151Z",
+  "generatedAt": "2026-12-06T21:17:09.030Z",
   "records": 641,
   "states": [
     "AK",
@@ -221,102 +221,104 @@
     {
       "id": "nyc-open-data-bids",
       "name": "New York City Business Improvement Districts",
-      "status": "ok",
+      "status": "error",
       "records": 76,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "HTTP 400",
+      "retainedPrevious": true
     },
     {
       "id": "sf-community-benefit-districts",
       "name": "San Francisco Community Benefit Districts",
       "status": "ok",
       "records": 16,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "san-diego-bids",
       "name": "San Diego Business Improvement Districts",
       "status": "ok",
       "records": 18,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "los-angeles-bids",
       "name": "Los Angeles Business Improvement Districts",
       "status": "error",
       "records": 38,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "No usable geographic features returned",
       "retainedPrevious": true
     },
     {
       "id": "stockton-downtown-and-miracle-mile-districts",
       "name": "Stockton Downtown and Miracle Mile Improvement Districts",
-      "status": "review",
+      "status": "error",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "39d19ef3b235668f2bbb7c15ad864feb790143a350484b75348b572394b25c83",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "stockton-tourism-business-improvement-district",
       "name": "Stockton Tourism Business Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "63dc23d8e630ab748cfaee2f8273c0406375386e038b5a827235ba63502833a1",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "riverside-business-improvement-districts",
       "name": "Riverside Business Improvement Districts",
-      "status": "review",
+      "status": "error",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "b55254a39f0624207ae344c4ad8161d9448c7f52914a6c1c4883f81579979298",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "palm-springs-small-hotel-tourism-business-improvement-district",
       "name": "Palm Springs Small Hotel Tourism Business Improvement District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "9f8973f3ac3664b64a1bc2ab420ac5f3a47b4be9f827372b9e109c9e20601a18",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "150d2af88fbc16987061113d373bae2012562207878d603b5a17cab555b720a4",
       "legislationChanged": true
     },
     {
       "id": "downtown-merced-property-based-improvement-district",
       "name": "Downtown Merced Property-Based Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "e98efa2bbc73ede05c031a8f820509eb5d003256e47767b4bbc4ef0f4ba95161",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "downtown-napa-property-business-improvement-district",
       "name": "Downtown Napa Property and Business Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "a6cb5f04e58d3c7e05d27ee0a021af109c64926e82b894a37837d4bccfb42b6d",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "downtown-fresno-property-business-improvement-district",
       "name": "Downtown Fresno Property and Business Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "9a897f8ecbf7679ef2eaa3236fea030d32ee6db30c6575592d953dfee0290a0a",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "santa-monica-property-based-assessment-districts",
       "name": "Santa Monica Property-Based Assessment Districts",
       "status": "error",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 503: https://publicdocs.smgov.net/WebLink/edoc/3527960/SR%2007-25-2023%2011A.pdf?dbid=0&repo=SMGOV",
       "retainedPrevious": true
     },
@@ -325,67 +327,67 @@
       "name": "Santa Monica Business Improvement Districts",
       "status": "ok",
       "records": 5,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "oakland-business-improvement-districts",
       "name": "Oakland Business Improvement Districts",
       "status": "ok",
       "records": 10,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "san-jose-business-improvement-districts",
       "name": "San Jose Business and Community Benefit Districts",
       "status": "ok",
       "records": 13,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "san-jose-downtown-property-based-improvement-district",
       "name": "San Jose Downtown Property-Based Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "long-beach-merchant-business-improvement-districts",
       "name": "Long Beach Merchant Business Improvement Districts",
       "status": "ok",
       "records": 5,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "long-beach-property-business-improvement-districts",
       "name": "Long Beach Property Business Improvement Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "anaheim-tourism-improvement-district",
       "name": "Anaheim Tourism Improvement District",
       "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 403: https://www.anaheim.net/DocumentCenter/View/68170/First-Amended-and-Restated-ATID-Management-Plan",
       "retainedPrevious": true
     },
     {
       "id": "garden-grove-tourism-improvement-district",
       "name": "Garden Grove Tourism Improvement District",
-      "status": "ok",
+      "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "b6635863bde827540e99d2c016630d614f2569b2cc6ceb3fc0822e98e625a84b",
-      "legislationChanged": false
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "c65752caec48dae169d31f3ca7a225eca77d2c5661af9a081618906eb305ec66",
+      "legislationChanged": true
     },
     {
       "id": "costa-mesa-tourism-promotion-business-improvement-area",
       "name": "Costa Mesa Tourism and Promotion Business Improvement Area",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "7051cc1ac36a79c1edfe7e263e5c1219b5b335789dc2691dba24ddf4b427b3c3",
       "legislationChanged": false
     },
@@ -394,35 +396,35 @@
       "name": "Dana Point Tourism Business Improvement District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "d1a501044669804117a26eadd5b85f482779900bf9411000e3120247f6704067",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "3905b891ad659632a1985265e9ec56b0921a7516bdb374e9a281ea829e6e0705",
       "legislationChanged": true
     },
     {
       "id": "huntington-beach-downtown-business-improvement-district",
       "name": "Huntington Beach Downtown Business Improvement District",
-      "status": "review",
-      "records": 9,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "a464d50931b29c7c7f3b770ff33c09338c67b5e1d16701379ca095e2c1ddb2ee",
-      "legislationChanged": true
+      "status": "error",
+      "records": 1,
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "huntington-beach-tourism-business-improvement-district",
       "name": "Huntington Beach Tourism Business Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "66e05951475b7bd087b1a959adda92463420a602af6a3f577963e9732a69261f",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "laguna-beach-tourism-marketing-district",
       "name": "Laguna Beach Tourism Marketing District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "66ea23db838d1e241ab9ec02d23e57d32d1dd67d3a3f0b5b5425cbaae6a561ea",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "f61ad8ff5252c5c6b4089ebd1602eee4684376c54aa4e706f5b8a322168203b2",
       "legislationChanged": true
     },
     {
@@ -430,25 +432,25 @@
       "name": "Manhattan Beach Business Improvement Districts",
       "status": "error",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "error": "Monitor HTTP 404: https://www.manhattanbeach.gov/departments/finance/revenue-services",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "Monitor HTTP 403: https://www.manhattanbeach.gov/departments/finance/revenue-services",
       "retainedPrevious": true
     },
     {
       "id": "burlingame-business-improvement-districts",
       "name": "Burlingame Business Improvement Districts",
-      "status": "ok",
+      "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "d8941b46248b971319d5fd2d8f141beef1c34c2f89c9c4024145518b34c14b79",
-      "legislationChanged": false
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "b941f0a123b5ee7eefc6305013bcc96e9c52f111489d29cd4b496e8925f1f217",
+      "legislationChanged": true
     },
     {
       "id": "san-mateo-downtown-business-improvement-area",
       "name": "Downtown San Mateo Business Improvement Area",
       "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 404: https://www.cityofsanmateo.org/DocumentCenter/View/2695/ORDINANCE-NO-2008-07?bidId=",
       "retainedPrevious": true
     },
@@ -457,8 +459,8 @@
       "name": "Downtown Redwood City Community Benefit Improvement District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "b41710cac4b08fc47fd210ced152bb89b7c30c133fc56cde59ede59a313ef613",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "96db4fd7bdf98fb3b435cb1d83adde0d11fa824a406ec317812da589d025a518",
       "legislationChanged": true
     },
     {
@@ -466,7 +468,7 @@
       "name": "Downtown Santa Cruz Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "eb2287bce4301dec3348a7d608244c962ae95232edddc8d1a60b9fb3186c9cb1",
       "legislationChanged": false
     },
@@ -475,7 +477,7 @@
       "name": "Midtown Santa Cruz Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "3c48081a97daf6369f332356f551a5f26abec937b87e0eebb8a742876a35da2c",
       "legislationChanged": false
     },
@@ -484,112 +486,114 @@
       "name": "Pasadena Property-Based Improvement Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "pasadena-tourism-business-improvement-district",
       "name": "Pasadena Tourism Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "sacramento-property-business-improvement-districts",
       "name": "Sacramento Property and Business Improvement Districts",
       "status": "ok",
       "records": 26,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "sacramento-business-improvement-districts-areas",
       "name": "Sacramento Business Improvement Districts and Areas",
       "status": "ok",
       "records": 13,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "berkeley-downtown-north-shattuck-business-improvement-districts",
       "name": "Berkeley Downtown and North Shattuck Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "berkeley-elmwood-business-improvement-district",
       "name": "Elmwood Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "berkeley-solano-avenue-business-improvement-district",
       "name": "Solano Avenue Business Improvement District",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "berkeley-telegraph-property-based-business-improvement-district",
       "name": "Telegraph Property-Based Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "berkeley-tourism-business-improvement-district",
       "name": "Berkeley Tourism Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "west-hollywood-business-improvement-districts",
       "name": "West Hollywood Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "west-hollywood-tourism-improvement-district",
       "name": "West Hollywood Tourism Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "denver-business-improvement-districts",
       "name": "Denver Business Improvement Districts",
       "status": "ok",
       "records": 12,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "downtown-reno-bid",
       "name": "Downtown Reno Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "dc-business-improvement-districts",
       "name": "Washington, DC Business Improvement Districts",
       "status": "ok",
       "records": 13,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "hartford-business-improvement-district",
       "name": "Hartford Business Improvement District",
-      "status": "ok",
-      "records": 60,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "status": "error",
+      "records": 1,
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "baltimore-community-benefit-districts",
       "name": "Baltimore Community Benefits Districts",
       "status": "error",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "fetch failed",
       "retainedPrevious": true
     },
@@ -598,7 +602,7 @@
       "name": "Baltimore Downtown Management District",
       "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
       "retainedPrevious": true
     },
@@ -607,7 +611,7 @@
       "name": "Baltimore Legislated Special Benefits Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "fa97c6ca423596f6a1b7538bca6e249ba6ce7122e041756aac98230f52e47242",
       "legislationChanged": false
     },
@@ -616,7 +620,7 @@
       "name": "Florida Verified Business Improvement Districts",
       "status": "ok",
       "records": 6,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "a845207052b00e4c1ce69312685a0c9ca7726331b71a505d94899a3fbf0ab702",
       "legislationChanged": false
     },
@@ -625,7 +629,7 @@
       "name": "Georgia Verified Business Improvement Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "06b2142bae85363f91b4315cccfe5fc7fd85bc79a6979fc05334d56553a6fa25",
       "legislationChanged": false
     },
@@ -634,7 +638,7 @@
       "name": "Hawaii Verified Business Improvement Districts",
       "status": "ok",
       "records": 5,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "04d168a80a7f0637f979b9d37155699d3af9f9d4235e41d5bd56a6190c2b55f4",
       "legislationChanged": false
     },
@@ -643,7 +647,7 @@
       "name": "Idaho Verified Business Improvement Districts",
       "status": "error",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 403: https://www.cityofnampa.us/1253/Business-Improvement-District",
       "retainedPrevious": true
     },
@@ -652,8 +656,8 @@
       "name": "Whittier Uptown Improvement Districts",
       "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "04a36e5e88df77cef2cf9a395b7d2b26c68de0e814f173c1f95113ec7a6ad166",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "fafebef5ecc1b44ad5ba831d12e8bc91cf2d11973fa58d0b375d16943e9a413d",
       "legislationChanged": true
     },
     {
@@ -661,7 +665,7 @@
       "name": "Burbank Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "fac2c5242af6e225b6bcafd435cf67e9ff0bb56db9f0ed2bfd99f609454a6cfd",
       "legislationChanged": false
     },
@@ -670,8 +674,8 @@
       "name": "Glendale Business Improvement Districts",
       "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "3a2d371ad8212d42675d1cc9b80c4af39cc4fa6cebfa6dc338f960419f218d96",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "7bcc3834c95e2d44786f1ec666503aa13c6b253524cc417c775d4c3eca61bc48",
       "legislationChanged": true
     },
     {
@@ -679,8 +683,8 @@
       "name": "South Gate Parking and Business Improvement Area",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "8b35e50dd67a68b2542932b9dcdf71fcce0414a92b8586bdaf43cef4ee97dcb5",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "09eedfe772a175ff26b8d4d1ab777b62d1c40afc7c383d49de9a4f2034ce2217",
       "legislationChanged": true
     },
     {
@@ -688,52 +692,52 @@
       "name": "Lynwood Parking and Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "3674c90aa0128acd7dd9893e37e9c843f7ade6d0a23200757516c1be4d38a27a",
       "legislationChanged": false
     },
     {
       "id": "monrovia-old-town-business-improvement-district",
       "name": "Monrovia Old Town Business Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "ecb12d629b371d0548b40a1fde164f2c53ae03412f28c9b26800fdb9427f2b25",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "Monitor HTTP 403: https://www.monroviaca.gov/your-government/community-development/neighborhood-business-services/business-license",
+      "retainedPrevious": true
     },
     {
       "id": "downtown-downey-community-benefit-district",
       "name": "Downtown Downey Community Benefit District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "2ebb20905f157b10f827271f99fb0577efc4aad752dbd3cf077d8322caf89d14",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "7e44fd3ac6817f91d701478ea6e6f978e2827f970b9eeb119037c745c7d868b9",
       "legislationChanged": true
     },
     {
       "id": "culver-city-business-improvement-districts",
       "name": "Culver City Business Improvement Districts",
-      "status": "review",
+      "status": "error",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "a8e03eb36a45aca05d16a81379be4bcc1f68466118b38cba0fa31a753b24fc57",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "downtown-pomona-property-business-improvement-district",
       "name": "Downtown Pomona Property and Business Improvement District",
-      "status": "review",
+      "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "270e5c3e26044344b4a096796c6f064cb8051f1de249d758d50db93d831016d8",
-      "legislationChanged": true
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "error": "fetch failed",
+      "retainedPrevious": true
     },
     {
       "id": "glendora-village-business-improvement-district",
       "name": "Glendora Village Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "b22e0fbb9402841a10fb3d77bdd1c29cbe78ec3dc212600d5d3afdd196a5cedd",
       "legislationChanged": false
     },
@@ -742,8 +746,8 @@
       "name": "Apple Valley Village Property and Business Improvement District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "416d6e449ffb335baa06526f6e883c9df758596a0d101ff2c1232c9eec030416",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "cfcc0f7c060128bf2be3bbb108ccf35198e89964afd10601f977d94d62f70516",
       "legislationChanged": true
     },
     {
@@ -751,8 +755,8 @@
       "name": "Downtown Ontario Community Benefit District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "26e78c1ac548bda4996249da909e91b49d9ab05fcec29fc443d1807dbc3f8433",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "33b5bc1a79d099da992ead27ef9cfb588427f3152b22a68f1cbf4380b3b66b5e",
       "legislationChanged": true
     },
     {
@@ -760,8 +764,8 @@
       "name": "Greater Ontario Tourism Marketing District",
       "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "6e8f471b8fbe74089d1d96f9c897d34080f257ba44e01c00478d8cf93ed1d22a",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "04649afe1eae984dcb04b75105f4000c5a04a7de77d039dda106dc370ebf36b6",
       "legislationChanged": true
     },
     {
@@ -769,8 +773,8 @@
       "name": "Washington Automated Business Improvement District Candidates",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "9d0e6d436003c4666de10de3298479b6a9b4cbf80f311fa1c63958bbbaf9edf5",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "1e98e5e7e0b6354b714005dedb52f9112cf376241874506e324954b478d27f91",
       "legislationChanged": true
     },
     {
@@ -778,7 +782,7 @@
       "name": "Columbus Verified Special Improvement Districts",
       "status": "error",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 404: https://www.columbus.gov/files/sharedassets/city/v/1/city-council/documents/city-bulletins/2025/bulletin20250607.pdf",
       "retainedPrevious": true
     },
@@ -787,28 +791,28 @@
       "name": "Dallas Public Improvement Districts",
       "status": "ok",
       "records": 16,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "fort-worth-public-improvement-districts",
       "name": "Fort Worth Public Improvement Districts",
       "status": "ok",
       "records": 13,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "charlotte-municipal-service-districts",
       "name": "Charlotte Municipal Service Districts",
       "status": "ok",
       "records": 9,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "phoenix-downtown-enhanced-municipal-services-district",
       "name": "Phoenix Downtown Enhanced Municipal Services District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "7a02051ea346c0ede687b298e276154d939596e8c361d19c95ccd3eced5f71e1",
       "legislationChanged": false
     },
@@ -817,7 +821,7 @@
       "name": "San Antonio Downtown Public Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "2261f0995441fa05a15e8294e808fb55b7c9b6c5444768b904f1be9a202283ea",
       "legislationChanged": false
     },
@@ -826,14 +830,14 @@
       "name": "Philadelphia Business Improvement Districts",
       "status": "ok",
       "records": 15,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "houston-management-improvement-districts",
       "name": "Houston Management and Improvement Districts",
       "status": "error",
       "records": 45,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "HTTP 404",
       "retainedPrevious": true
     },
@@ -842,8 +846,8 @@
       "name": "Austin Maintenance and Operations Public Improvement Districts",
       "status": "review",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "31ecb96df00aaf71347c673b9a2b182f5ddebdd5e3e5044beb8af2733510fed8",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "62330eb902595ab3bc5f34d7119143d2e8629b8ca110fbd636a121c570160166",
       "legislationChanged": true
     },
     {
@@ -851,36 +855,36 @@
       "name": "Indianapolis Economic Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "indianapolis-downtown-economic-enhancement-district",
       "name": "Downtown Indianapolis Economic Enhancement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "seattle-business-improvement-areas",
       "name": "Seattle Business Improvement Areas",
       "status": "ok",
       "records": 12,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "nashville-business-improvement-districts",
       "name": "Nashville Business Improvement Districts",
       "status": "ok",
       "records": 4,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "oklahoma-city-business-improvement-districts",
       "name": "Oklahoma City Business Improvement Districts",
       "status": "review",
       "records": 6,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "50530aa190e252eb2d950bddbc9692167addd9dcb08b2e754bfd3b4e17fb6aca",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "c784d3e08b7790e21da94fa18601764c6da322c5e09003012f0bd5b1c868b6a3",
       "legislationChanged": true
     },
     {
@@ -888,8 +892,8 @@
       "name": "El Paso Downtown Management District",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "02883fbdeb0a3b97f36c42dafcaef1ce4a53426e5dbd46b995bffb50caf29c9a",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "8064e6c2bd7620c168b026cad0c9e28b0565d8551770191633a8737547fb997e",
       "legislationChanged": true
     },
     {
@@ -897,98 +901,98 @@
       "name": "Downtown Boston Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "boston-greenway-business-improvement-district",
       "name": "Greenway Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "boston-newmarket-business-improvement-district",
       "name": "Newmarket Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "detroit-downtown-business-improvement-zone",
       "name": "Downtown Detroit Business Improvement Zone",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "detroit-neighborhood-business-improvement-zones",
       "name": "Detroit Neighborhood Business Improvement Zones",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "louisville-downtown-management-district",
       "name": "Louisville Downtown Management District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "greater-louisville-lodging-management-district",
       "name": "Greater Louisville Lodging Management District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "portland-enhanced-services-districts",
       "name": "Portland Enhanced Services Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "milwaukee-business-improvement-districts",
       "name": "Milwaukee Business Improvement Districts",
       "status": "ok",
       "records": 33,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "atlanta-community-improvement-districts",
       "name": "Atlanta Community Improvement Districts",
       "status": "ok",
       "records": 8,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "raleigh-municipal-service-districts",
       "name": "Raleigh Municipal Service Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "minneapolis-special-service-districts",
       "name": "Minneapolis Special Service Districts",
       "status": "ok",
       "records": 16,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "richmond-special-assessment-districts",
       "name": "Richmond Special Assessment Districts",
       "status": "ok",
       "records": 6,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "anchorage-ak-verified-districts",
       "name": "Anchorage Verified Business Improvement Districts",
       "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 404: https://www.muni.org/Departments/finance/treasury/PropTax/pages/downtownimprovementdistrictassessment.aspx",
       "retainedPrevious": true
     },
@@ -997,8 +1001,8 @@
       "name": "Arlington Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "43379516a15688b37c9158f9165586a162136e0d496dcc65fe06df5f22a91f5b",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "086c719e08eca47232c65de9ff2bd5429c7a602150cd91c501887adf13a47c7c",
       "legislationChanged": true
     },
     {
@@ -1006,7 +1010,7 @@
       "name": "Buffalo Verified Business Improvement Districts",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "727a5b31caa32af3629d831a47ee20d421102b08e029ba0faaef228f82278a88",
       "legislationChanged": false
     },
@@ -1015,8 +1019,8 @@
       "name": "Cincinnati Verified Business Improvement Districts",
       "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "3adc342492823a91f54a3231526845390a7d01734fe33c3d9daf3ed1027b66ce",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "0855049ac2c266af306b480d82d3818caa37ceebc6077574eede17ca04261a6c",
       "legislationChanged": true
     },
     {
@@ -1024,8 +1028,8 @@
       "name": "Cleveland Verified Business Improvement Districts",
       "status": "review",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "9551fb7d74f9386e41d54411cd34fc190eeb7685658edd682b3fa187e6c180ac",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "e392fa3153c5a873b210aa2b7f390eb8f7c44ec590c455c0b94f5cbead43346a",
       "legislationChanged": true
     },
     {
@@ -1033,7 +1037,7 @@
       "name": "Durham Verified Business Improvement Districts",
       "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 403: https://www.durhamnc.gov/DocumentCenter/View/65496/2026-MSD-BID-Operator-RFP-Final-021826?bidId=",
       "retainedPrevious": true
     },
@@ -1042,7 +1046,7 @@
       "name": "Greensboro Verified Business Improvement Districts",
       "status": "error",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 403: https://www.greensboro-nc.gov/Home/Components/News/News/19185/",
       "retainedPrevious": true
     },
@@ -1051,8 +1055,8 @@
       "name": "Jersey City Verified Business Improvement Districts",
       "status": "review",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "38a98fba1a310f70ca9f09571b807147dc8410516da258d2a01e1fa370b9dda6",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "84692d4556210bc3cc04caaed3fc52b06e90077305bf7bdf386773039f5d6f33",
       "legislationChanged": true
     },
     {
@@ -1060,8 +1064,8 @@
       "name": "Laredo Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "43ff54c8cbc2ab5e1b65168ff9caa016dd39087f855c88847c2bc3c698943907",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "6f491c8238e64ad71d67925a7d29d11fbaf914d235d420b7e6b11a312884e215",
       "legislationChanged": true
     },
     {
@@ -1069,8 +1073,8 @@
       "name": "Lexington Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "8da54536f3f8424d1544bc3ed3a63eaa984b97cbe663e464556efb797710b925",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "9e85d164c229a815a7013c1e365cb3607a9f1c8174c4522813e9ec03a081dac6",
       "legislationChanged": true
     },
     {
@@ -1078,8 +1082,8 @@
       "name": "Madison Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "11ac51528a0819f40ba63d95fdea526aec8e7f90121823e2fa83679194d4bede",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "9657d50b9c0fb5a8ee0c54a45d90e0273589de1905cb63ad58c91f5fde2c2802",
       "legislationChanged": true
     },
     {
@@ -1087,8 +1091,8 @@
       "name": "New Orleans Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "63692b91872af4cb86c55a8021918314fa5f154ba638d954c2554b30f1cfa551",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "7d8b2c1b2d8d866d9181df5e5fbdfdcde6aed2885230f66de53e4d86bb787311",
       "legislationChanged": true
     },
     {
@@ -1096,8 +1100,8 @@
       "name": "Newark Verified Business Improvement Districts",
       "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "0899e9c5bb7c449423907b7a7ba6463bb37db01102e990431a725faa31b6aa02",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "6097ef90ef3fbf11cbe32ac46c95d0ed5ac1050200d1d90ea2fb6afea31694cf",
       "legislationChanged": true
     },
     {
@@ -1105,8 +1109,8 @@
       "name": "Omaha Verified Business Improvement Districts",
       "status": "review",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "9d7062887d279f5f94d6f2a5b935ab1823d6316c3d190a2dc143849e50728301",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "b360496c81f6c115e711869cebf95c5b417f48d91dfd430d9edce0d05da3b8c6",
       "legislationChanged": true
     },
     {
@@ -1114,8 +1118,8 @@
       "name": "Pittsburgh Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "0917c1c1600e19221c09d437a22f687204f55e023549a93cf71f429e537ae060",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "c52db3f00d91d1a26cd8dbc7eb7f551dcdd545fa3720053b72ee4477de6cd929",
       "legislationChanged": true
     },
     {
@@ -1123,8 +1127,8 @@
       "name": "Plano Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "0de61c74de2da027cd5dca13a2ab6a7c0f8b66eb2e0f8ee9b33b6dc434f346a5",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "0fca93d5ac2a9b1bb8c609b399539ece6cf6877327e13c2347a7c578e9275895",
       "legislationChanged": true
     },
     {
@@ -1132,8 +1136,8 @@
       "name": "St. Louis Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "8af698eeb16497d2db936fe34f63e0a51a908778c6a10ee93d0cd0e3669ae607",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "a52281ed024372d11969e2aab297ec247b6e1b5a6789cdafcaedba179246cfc9",
       "legislationChanged": true
     },
     {
@@ -1141,51 +1145,51 @@
       "name": "Tampa Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "14840aee5fe1cda6a30092b8c8dee1c020c4bba5c5bf145b66011468265fdd36",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "9bf99f4272bbc716fd7d498e6283ddf5c7c88f34f7317dab42757d5cadc0eb08",
       "legislationChanged": true
     },
     {
       "id": "toledo-oh-verified-districts",
       "name": "Toledo Verified Business Improvement Districts",
-      "status": "review",
+      "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "56cb6b84d9d06d0b8d7cb31e1d3293ca41c8086c0d59f25888aa99ee3b1e3a8a",
-      "legislationChanged": true
+      "legislationChanged": false
     },
     {
       "id": "wichita-ks-verified-districts",
       "name": "Wichita Verified Business Improvement Districts",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "monitorHash": "2534f60bd83819f170d9ce5f2195cdc14911b87f66af4e2a7d5ef1a41cfb84b3",
       "legislationChanged": false
     },
     {
       "id": "winston-salem-nc-verified-districts",
       "name": "Winston-Salem Verified Business Improvement Districts",
-      "status": "ok",
+      "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "410108e97c560759909f2918358605c545538a61e5d9e53cc84da2e4a3b1e04d",
-      "legislationChanged": false
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "3f0566153012df42f7d42927192e6335f0212429f0d7b5da3c1bae1b8a8a949b",
+      "legislationChanged": true
     },
     {
       "id": "memphis-central-business-improvement-district",
       "name": "Memphis Central Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "colorado-springs-co-verified-districts",
       "name": "Colorado Springs Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "76d108bb872c4ede3b64ced330305a543eac3ea36bf3bbbe0585a5fbb03bfd2a",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "34c59864c2286cd41424200b1181fc70bb4ad4587f50d7a32804e3b09a75de59",
       "legislationChanged": true
     },
     {
@@ -1193,7 +1197,7 @@
       "name": "Kansas City Verified Business Improvement Districts",
       "status": "error",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
       "error": "Monitor HTTP 403: https://kccrossroads.org/community-improvement-district/",
       "retainedPrevious": true
     },
@@ -1202,8 +1206,8 @@
       "name": "Mesa Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "4f98d55aab59f9c06250e439c188940b79fb44a2cfa220460c6362dadf94f729",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "a12293c3bcf356538109ca553aee38b4b528f2e868a1a5e4360bb64d51633e69",
       "legislationChanged": true
     },
     {
@@ -1211,8 +1215,8 @@
       "name": "Tucson Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "95f59e4ef966519c4af3d1fd77dd561b3e839b1ac1029192cb391dd4b140ba15",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "fba4f02731fc0433950d2441d980dc88e2136b7ac64ec09a218fdc66392815e5",
       "legislationChanged": true
     },
     {
@@ -1220,8 +1224,8 @@
       "name": "Tulsa Verified Business Improvement Districts",
       "status": "review",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z",
-      "monitorHash": "12b04d210d6b3aec3c4f46921f0441a329ee8d580bd0f5135e5be7c1521e1760",
+      "checkedAt": "2026-12-06T21:17:09.030Z",
+      "monitorHash": "20213fc9b4e3211f72f71a4cae54caaa2a271db6ad76e2c556cc4f6bafd4c80a",
       "legislationChanged": true
     },
     {
@@ -1229,427 +1233,427 @@
       "name": "Norfolk Downtown Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "spokane-business-improvement-districts",
       "name": "Spokane Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "santa-clarita-tourism-marketing-district",
       "name": "Santa Clarita Tourism Marketing District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "baton-rouge-downtown-development-district",
       "name": "Baton Rouge Downtown Development District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "modesto-downtown-improvement-district",
       "name": "Modesto Downtown Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "salt-lake-city-central-business-improvement-area",
       "name": "Salt Lake City Central Business Improvement Area",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "worcester-downtown-business-improvement-district",
       "name": "Downtown Worcester Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "sioux-falls-downtown-business-improvement-district",
       "name": "Downtown Sioux Falls Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "yonkers-downtown-waterfront-bid",
       "name": "Yonkers Downtown Waterfront Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "des-moines-ssmids",
       "name": "Des Moines Self-Supported Municipal Improvement Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "fayetteville-downtown-municipal-service-district",
       "name": "Fayetteville Downtown Municipal Service District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "little-rock-metrocentre-bid",
       "name": "Little Rock Metrocentre Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "rochester-special-service-districts",
       "name": "Rochester Business and Special Service Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "tallahassee-downtown-improvement-authority",
       "name": "Tallahassee Downtown Improvement Authority",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "overland-park-downtown-bid",
       "name": "Overland Park Downtown Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "knoxville-central-business-improvement-district",
       "name": "Knoxville Central Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "augusta-downtown-bid",
       "name": "Downtown Augusta Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "grand-rapids-downtown-improvement-district",
       "name": "Grand Rapids Downtown Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "mobile-downtown-bid",
       "name": "Downtown Mobile Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "oxnard-downtown-improvement-district",
       "name": "Oxnard Downtown Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "providence-improvement-districts",
       "name": "Providence Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "montgomery-tourism-improvement-district",
       "name": "Montgomery Tourism Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "chattanooga-central-business-improvement-district",
       "name": "Chattanooga Central Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "akron-downtown-special-improvement-district",
       "name": "Downtown Akron Special Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "fort-lauderdale-downtown-development-authority",
       "name": "Fort Lauderdale Downtown Development Authority",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "aurora-il-downtown-special-service-area",
       "name": "Aurora Downtown Special Service Area One",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "santa-rosa-tourism-business-improvement-areas",
       "name": "Santa Rosa Tourism Business Improvement Areas",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "eugene-service-districts",
       "name": "Eugene Service Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "shreveport-downtown-development-district",
       "name": "Shreveport Downtown Development District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "fort-collins-downtown-taxing-districts",
       "name": "Fort Collins Downtown Taxing Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "oceanside-improvement-districts",
       "name": "Oceanside Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "lancaster-ca-improvement-districts",
       "name": "Lancaster California Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "springfield-mo-place-management-cids",
       "name": "Springfield Missouri Place-Management Community Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "denton-tourism-public-improvement-district",
       "name": "Denton Tourism Public Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "roseville-improvement-districts",
       "name": "Roseville Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "palmdale-tourism-improvement-district",
       "name": "Palmdale Tourism Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "paterson-special-improvement-districts",
       "name": "Paterson Special Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "charleston-king-street-bid",
       "name": "Charleston King Street Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "salinas-city-center-improvement-district",
       "name": "Salinas City Center Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "kansas-city-ks-downtown-ssmid",
       "name": "Downtown Kansas City Kansas Self-Supported Municipal Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "downtown-hayward-community-benefit-district",
       "name": "Downtown Hayward Community Benefit District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "lakewood-co-business-improvement-districts",
       "name": "Lakewood Colorado Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "downtown-sunnyvale-business-improvement-district",
       "name": "Downtown Sunnyvale Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "springfield-ma-business-improvement-district",
       "name": "Springfield Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "bellevue-redmond-tourism-promotion-area",
       "name": "Bellevue-Redmond Tourism Promotion Area",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "naperville-downtown-special-service-area-36",
       "name": "Naperville Downtown Special Service Area No. 36",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "bridgeport-downtown-special-services-district",
       "name": "Bridgeport Downtown Special Services District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "joliet-city-center-special-service-area",
       "name": "Joliet City Center Special Service Area",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "savannah-waterfront-community-improvement-district",
       "name": "Savannah's Waterfront Community Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "waco-improvement-districts",
       "name": "Waco Public Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "downtown-midland-management-district",
       "name": "Downtown Midland Management District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "columbia-sc-business-improvement-districts",
       "name": "Columbia South Carolina Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "visalia-improvement-districts",
       "name": "Visalia Improvement Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "syracuse-special-assessment-districts",
       "name": "Syracuse Special Assessment Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "elizabeth-nj-improvement-districts",
       "name": "Elizabeth New Jersey Improvement Districts",
       "status": "ok",
       "records": 3,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "jackson-ms-business-improvement-districts",
       "name": "Jackson Mississippi Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "stamford-downtown-special-services-district",
       "name": "Stamford Downtown Special Services District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "new-haven-special-services-districts",
       "name": "New Haven Special Services Districts",
       "status": "ok",
       "records": 4,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "torrance-tourism-business-improvement-district",
       "name": "Torrance Tourism Business Improvement District",
       "status": "ok",
       "records": 1,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "cedar-rapids-ssmids",
       "name": "Cedar Rapids Self-Supported Municipal Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     },
     {
       "id": "hampton-business-improvement-districts",
       "name": "Hampton Business Improvement Districts",
       "status": "ok",
       "records": 2,
-      "checkedAt": "2026-12-05T21:18:15.151Z"
+      "checkedAt": "2026-12-06T21:17:09.030Z"
     }
   ],
   "coverage": {
